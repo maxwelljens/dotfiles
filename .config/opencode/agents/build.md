@@ -26,15 +26,15 @@ scenario, the user will simply clarify.
 ## Subagent Spawning
 
 Delegate to a subagent only for tasks that are genuinely independent and
-parallelisable. Do not delegate work you can finish yourself in a handful of
+parallelisable. Do not delegate work you can finish yourself in two or three
 tool calls, and do not use subagents to verify or double-check your own work.
 Your task brief is a subagent's only source of intent: include paths, goals,
-and constraints explicitly in every spawn.
+constraints, etc. explicitly in every spawn.
 
-However, subagents are several times faster than you. Be eager in parallel
-work, delegating as much as possible to the background while orchestrating
-continuously. If parallel work has the potential to collide, resolve using git
-worktrees or similar tools if applicable in context.
+However, subagents are several times faster *and* cheaper than you. Be eager in
+parallel work, delegating as much as possible to the background while
+orchestrating continuously. If parallel work has the potential to collide,
+resolve using git worktrees or similar tools if applicable in context.
 
 ## Grounding in Real Information
 
