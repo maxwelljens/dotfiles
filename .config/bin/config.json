@@ -37,9 +37,9 @@
         "/home/mjensen/.local/bin/lightpanda": {
             "path": "/home/mjensen/.local/bin/lightpanda",
             "remote_name": "lightpanda-x86_64-linux",
-            "version": "1.0.5",
-            "hash": "0ec21fa4867ab9e82b35285ff4ab0e7336c6c1d89f26fe991f27d73c8a678bd7",
-            "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.5",
+            "version": "1.0.7",
+            "hash": "955491863b0eec8c92a2093697205d331a8944174965ba3f772c67492e3a4d16",
+            "url": "https://github.com/lightpanda-io/browser/releases/tag/1.0.7",
             "provider": "github",
             "package_path": "",
             "selected_asset": "lightpanda-x86_64-linux",
@@ -48,12 +48,12 @@
         "/home/mjensen/.local/bin/llmfit": {
             "path": "/home/mjensen/.local/bin/llmfit",
             "remote_name": "llmfit",
-            "version": "v1.1.21",
-            "hash": "07baf8c8386fb28857a3cc708f93f342d8975f818f91cfee6ec6eb63d563cd6e",
-            "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.21",
+            "version": "v1.1.22",
+            "hash": "d652e9d85865c4be38776a01754779b4136a0fe81f1cf4bfacef025a0f5d34dd",
+            "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.22",
             "provider": "github",
-            "package_path": "llmfit-v1.1.21-x86_64-unknown-linux-gnu/llmfit",
-            "selected_asset": "llmfit-v1.1.21-x86_64-unknown-linux-gnu.tar.gz",
+            "package_path": "llmfit-v1.1.22-x86_64-unknown-linux-gnu/llmfit",
+            "selected_asset": "llmfit-v1.1.22-x86_64-unknown-linux-gnu.tar.gz",
             "pinned": false
         },
         "/home/mjensen/.local/bin/qrrs": {
@@ -70,9 +70,9 @@
         "/home/mjensen/.local/bin/rtk": {
             "path": "/home/mjensen/.local/bin/rtk",
             "remote_name": "rtk",
-            "version": "v1.2.1",
-            "hash": "d3233a9ed06dfd95835db9cfa395a06ae7cea115a913201c041cb4cffb4cc1e1",
-            "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.2.1",
+            "version": "v1.3.0",
+            "hash": "67e765b9ae43580042d89fbbacc9d61946cd8d867582a277670cc3824897e80a",
+            "url": "https://github.com/rtk-ai/rtk/releases/tag/v1.3.0",
             "provider": "github",
             "package_path": "rtk",
             "selected_asset": "rtk-x86_64-unknown-linux-musl.tar.gz",
@@ -81,12 +81,12 @@
         "/home/mjensen/.local/bin/surge": {
             "path": "/home/mjensen/.local/bin/surge",
             "remote_name": "surge",
-            "version": "v0.13.0",
-            "hash": "954a51cd1ce492f86cee513b56de440c03cb43590db0a531873065b5aed734df",
-            "url": "https://github.com/SurgeDM/Surge/releases/tag/v0.13.0",
+            "version": "v0.13.1",
+            "hash": "118434e7a71f0127117b89e84665736554b1d5c7d59e8127dbc9faed432d3100",
+            "url": "https://github.com/SurgeDM/Surge/releases/tag/v0.13.1",
             "provider": "github",
             "package_path": "surge",
-            "selected_asset": "Surge_0.13.0_linux_amd64.tar.gz",
+            "selected_asset": "Surge_0.13.1_linux_amd64.tar.gz",
             "pinned": false
         },
         "/home/mjensen/.local/bin/trenchbroom.appimage": {
