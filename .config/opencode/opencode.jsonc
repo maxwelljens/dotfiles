@@ -64,7 +64,8 @@
           "X-API-Key": "sk-tinyfish-Hk4da2Ru0JRQthjvQjo8c8p_mlioAH3A"
         }
       }
-    }
+    },
+    "codebase-memory-mcp": {"command":["/home/mjensen/.local/bin/codebase-memory-mcp"],"type":"local"}
   },
   "permission": {
     "read": "allow",
@@ -139,6 +140,15 @@
       "model": "opencode-go/deepseek-v4.1-flash"
     },
     "researcher": {
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "codebase-memory-scout": {
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "codebase-memory-auditor": {
+      "model": "opencode-go/deepseek-v4.1-flash"
+    },
+    "codebase-memory": {
       "model": "opencode-go/deepseek-v4.1-flash"
     }
   }
