@@ -151,14 +151,14 @@
     }
   },
 
-  // Tencent Cloud Token Plan (TokenHub)
+  // Tencent Cloud
   "providers": {
     "tencent": {
-      "name": "Tencent Token Plan",
+      "name": "Tencent",
       "env": ["TENCENT_API_KEY"],
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-        "baseURL": "https://tokenhub-intl.tencentcloudmaas.com/plan/v3"
+        "baseURL": "https://tokenhub-intl.tencentcloudmaas.com/v1"
       },
       "models": {
         "auto": {
@@ -201,54 +201,6 @@
           "limit": {
             "context": 1024000,
             "output": 64000
-          },
-          "body": {
-            "thinking": {
-              "type": "enabled"
-            }
-          }
-        },
-        "kimi-k2.6": {
-          "name": "Kimi-K2.6",
-          "capabilities": {
-            "tools": true,
-            "input": ["text"],
-            "output": ["text"]
-          },
-          "limit": {
-            "context": 256000
-          },
-          "body": {
-            "thinking": {
-              "type": "enabled"
-            }
-          }
-        },
-        "minimax-m3": {
-          "name": "MiniMax-M3",
-          "capabilities": {
-            "tools": true,
-            "input": ["text"],
-            "output": ["text"]
-          },
-          "limit": {
-            "context": 1000000
-          },
-          "body": {
-            "thinking": {
-              "type": "enabled"
-            }
-          }
-        },
-        "glm-5.2": {
-          "name": "GLM-5.2",
-          "capabilities": {
-            "tools": true,
-            "input": ["text"],
-            "output": ["text"]
-          },
-          "limit": {
-            "context": 1000000
           },
           "body": {
             "thinking": {
