@@ -12,6 +12,17 @@
             "selected_asset": "bin_0.30.0_linux_amd64",
             "pinned": false
         },
+        "/home/mjensen/.local/bin/codebase-memory-mcp": {
+            "path": "/home/mjensen/.local/bin/codebase-memory-mcp",
+            "remote_name": "codebase-memory-mcp",
+            "version": "v0.12.1",
+            "hash": "6761236d038de87bf49da5695dd52d7928180d814624d4ceb8d8e849ba07f4c8",
+            "url": "https://github.com/DeusData/codebase-memory-mcp",
+            "provider": "github",
+            "package_path": "codebase-memory-mcp",
+            "selected_asset": "codebase-memory-mcp-linux-amd64.tar.gz",
+            "pinned": false
+        },
         "/home/mjensen/.local/bin/codemap": {
             "path": "/home/mjensen/.local/bin/codemap",
             "remote_name": "codemap",
