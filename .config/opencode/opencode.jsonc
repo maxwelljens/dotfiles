@@ -89,7 +89,7 @@
       ]
     },
     "code-executor": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214",
+      "model": "opencode-go/deepseek-v4.1-flash",
       "permissions": [
         {
           "action": "subagent",
@@ -119,37 +119,37 @@
       ]
     },
     "code-reviewer": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "committer": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "explore": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "debugger": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "documenter": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "terminal-worker": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "test-automator": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "researcher": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "codebase-memory-scout": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "codebase-memory-auditor": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     },
     "codebase-memory": {
-      "model": "opencode-go/deepseek-v4.1-flash-1214"
+      "model": "opencode-go/deepseek-v4.1-flash"
     }
   }
 }
