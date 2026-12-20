@@ -13,4 +13,10 @@ input {
         natural-scroll
         dwt
     }
+    keyboard {
+        xkb {
+            layout "pl,no"
+            options "grp:shifts_toggle"
+        }
+    }
 }
