@@ -3,6 +3,35 @@
   "experimental": {
     "subagent_depth": 2
   },
+  "providers": {
+    "loyal": {
+      "name": "Loyal 6GB (local llama.cpp)",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "loyal": {
+          "modelID": "loyal",
+          "name": "Loyal 6GB",
+          "capabilities": {
+            "tools": true,
+            "input": ["text"],
+            "output": ["text"],
+            "reasoning": {
+              "supported": true,
+              "effort": ["medium", "xhigh"]
+            }
+          },
+          "compatibility": {
+            "reasoningField": "reasoning_content",
+            "maxTokensField": "max_tokens"
+          },
+          "limit": { "context": 65536, "output": 16384 }
+        }
+      }
+    }
+  },
   "mcp": {
     "gopls": {
       "type": "local",

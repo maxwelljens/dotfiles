@@ -1,0 +1,155 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "experimental": {
+    "subagent_depth": 2
+  },
+  "mcp": {
+    "gopls": {
+      "type": "local",
+      "command": [
+        "gopls",
+        "mcp"
+      ],
+      "enabled": true
+    },
+    "lightpanda": {
+      "type": "local",
+      "command": [
+        "lightpanda",
+        "mcp"
+      ],
+      "enabled": true
+    },
+    "godot": {
+      "type": "local",
+      "command": [
+        "deno",
+        "x",
+        "@coding-solo/godot-mcp"
+      ],
+      "environment": {
+        "GODOT_PATH": "/usr/bin/godot",
+        "DEBUG": "true"
+      },
+      "enabled": true,
+      "timeout": 60000
+    },
+    "blender": {
+      "type": "local",
+      "command": [
+        "uv",
+        "--directory",
+        "/home/mjensen/Projekty/blender_mcp/mcp",
+        "run",
+        "blender-mcp"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "craft-anything": {
+      "type": "local",
+      "command": [
+        "craft-anything.appimage",
+	"--cli",
+        "mcp"
+      ],
+      "enabled": true,
+      "timeout": 60000
+    },
+    "servers": {
+      "tinyfish": {
+        "type": "remote",
+        "url": "https://agent.tinyfish.ai/mcp?source=tinyfish_cli&client=opencode&connect_attempt_id=b3a49d83-172c-432e-a2c3-1c49b99fe773",
+        "headers": {
+          "X-API-Key": "sk-tinyfish-Hk4da2Ru0JRQthjvQjo8c8p_mlioAH3A"
+        }
+      }
+    },
+    "codebase-memory-mcp": {"command":["/home/mjensen/.local/bin/codebase-memory-mcp"],"type":"local"}
+  },
+  "permission": {
+    "read": "allow",
+    "list": "allow",
+    "grep": "allow",
+    "edit": "allow",
+    "gopls_*": "allow",
+    "lightpanda": "allow",
+    "codemap_*": "allow",
+    "godot_*": "allow",
+    "blender_*": "allow"
+  },
+  "agents": {
+    "plan": {
+      "permissions": [
+        {
+          "action": "subagent",
+          "resource": "researcher",
+          "effect": "allow"
+        }
+      ]
+    },
+    "code-executor": {
+      "model": "deepseek/deepseek-flash",
+      "permissions": [
+        {
+          "action": "subagent",
+          "resource": "*",
+          "effect": "deny"
+        },
+        {
+          "action": "subagent",
+          "resource": "explore",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "terminal-worker",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "test-automator",
+          "effect": "allow"
+        },
+        {
+          "action": "subagent",
+          "resource": "documenter",
+          "effect": "allow"
+        }
+      ]
+    },
+    "code-reviewer": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "committer": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "explore": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "debugger": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "documenter": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "terminal-worker": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "test-automator": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "researcher": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "codebase-memory-scout": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "codebase-memory-auditor": {
+      "model": "deepseek/deepseek-flash"
+    },
+    "codebase-memory": {
+      "model": "deepseek/deepseek-flash"
+    }
+  }
+}
